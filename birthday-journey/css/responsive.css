@@ -1,0 +1,393 @@
+/* ============================================
+   CINEMATIC BIRTHDAY JOURNEY — RESPONSIVE
+   ============================================ */
+
+/* === LARGE DESKTOP (1600px+) === */
+@media screen and (min-width: 1600px) {
+    :root {
+        font-size: 18px;
+    }
+    
+    .page-content {
+        max-width: 1400px;
+    }
+}
+
+/* === DESKTOP (1024px - 1599px) === */
+@media screen and (min-width: 1024px) and (max-width: 1599px) {
+    :root {
+        font-size: 16px;
+    }
+}
+
+/* === TABLET (768px - 1023px) === */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    :root {
+        font-size: 15px;
+        --spacing-lg: 2.5rem;
+        --spacing-xl: 3.5rem;
+    }
+    
+    .page-content {
+        width: 85%;
+        padding: var(--spacing-md);
+    }
+    
+    .page-content-scrollable {
+        padding: var(--spacing-md);
+    }
+    
+    .hero-title {
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .hero-subtitle {
+        margin-bottom: var(--spacing-lg);
+    }
+    
+    .cta-button {
+        padding: 0.9rem 2rem;
+        margin-top: var(--spacing-md);
+    }
+    
+    .image-container {
+        max-width: 600px;
+    }
+    
+    .message-container {
+        padding: var(--spacing-md);
+    }
+    
+    .letter-paper {
+        padding: 2rem;
+        max-height: 55vh;
+    }
+}
+
+/* === MOBILE LANDSCAPE (568px - 767px) === */
+@media screen and (min-width: 568px) and (max-width: 767px) and (orientation: landscape) {
+    :root {
+        font-size: 14px;
+    }
+    
+    .page-content {
+        width: 90%;
+        padding: 1rem;
+    }
+    
+    .page-content-scrollable {
+        padding: 1rem 0.75rem;
+    }
+    
+    .hero-title {
+        margin-bottom: 1rem;
+    }
+    
+    .hero-subtitle {
+        margin-bottom: 1.5rem;
+    }
+    
+    .cta-button {
+        padding: 0.7rem 1.5rem;
+        margin-top: 1rem;
+        font-size: 0.85rem;
+    }
+    
+    .message-container,
+    .countdown-container,
+    .cake-container {
+        min-height: auto;
+        padding: 1rem;
+    }
+    
+    .letter-paper {
+        padding: 1.5rem;
+        max-height: 50vh;
+    }
+    
+    .birthday-cake {
+        width: 150px;
+        height: 180px;
+    }
+}
+
+/* === MOBILE PORTRAIT (320px - 767px) === */
+@media screen and (max-width: 767px) {
+    :root {
+        font-size: 14px;
+        --spacing-sm: 0.75rem;
+        --spacing-md: 1.25rem;
+        --spacing-lg: 2rem;
+        --spacing-xl: 2.5rem;
+    }
+    
+    body {
+        overflow-x: hidden;
+    }
+    
+    .page-content {
+        width: 92%;
+        padding: 1rem 0.75rem;
+    }
+    
+    /* Page 3 - Mobile scrollable content */
+    .page-content-scrollable {
+        max-height: 100vh;
+        max-height: 100svh;
+        overflow-y: auto;
+        overflow-x: hidden;
+        padding: 1.5rem 0.75rem;
+        justify-content: flex-start;
+    }
+    
+    .title-line {
+        font-size: clamp(2rem, 10vw, 3.5rem);
+        line-height: 1.15;
+        word-break: break-word;
+        overflow-wrap: break-word;
+        hyphens: auto;
+    }
+    
+    .hero-name {
+        font-size: clamp(1.6rem, 8vw, 2.8rem);
+        line-height: 1.25;
+        margin-top: 0.5rem;
+        word-break: break-word;
+        overflow-wrap: break-word;
+        hyphens: auto;
+    }
+    
+    .subtitle-line {
+        font-size: clamp(0.95rem, 4vw, 1.2rem);
+        line-height: 1.6;
+        margin: 0.5rem 0;
+        word-break: break-word;
+        overflow-wrap: break-word;
+    }
+    
+    .section-title {
+        font-size: clamp(1.8rem, 8vw, 3rem);
+        margin-bottom: var(--spacing-md);
+        line-height: 1.2;
+        word-break: break-word;
+        overflow-wrap: break-word;
+    }
+    
+    /* Page 3 Message Heading - Mobile */
+    .message-heading {
+        font-size: clamp(1.6rem, 7vw, 2.8rem);
+        margin-bottom: var(--spacing-md);
+        line-height: 1.2;
+    }
+    
+    /* Buttons Mobile */
+    .cta-button {
+        padding: 0.85rem 1.8rem;
+        font-size: clamp(0.75rem, 3vw, 0.95rem);
+        margin-top: var(--spacing-md);
+        white-space: normal;
+        text-align: center;
+        line-height: 1.4;
+        min-height: 48px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .button-text {
+        word-break: break-word;
+        overflow-wrap: break-word;
+    }
+    
+    .button-container {
+        padding: var(--spacing-md) 0;
+        margin-top: var(--spacing-sm);
+    }
+    
+    .hero-title {
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .hero-subtitle {
+        margin-bottom: var(--spacing-lg);
+        padding: 0 0.5rem;
+    }
+    
+    .image-container {
+        margin: var(--spacing-md) auto;
+        max-width: 100%;
+        width: 95%;
+    }
+    
+    .image-frame {
+        border-width: 2px;
+    }
+    
+    /* Page 3 Message Container - Mobile */
+    .message-container {
+        padding: var(--spacing-md) var(--spacing-sm);
+        min-height: auto;
+    }
+    
+    .typing-text {
+        font-size: clamp(1.1rem, 5vw, 1.6rem);
+        line-height: 1.8;
+        padding: 0 0.5rem;
+        word-break: break-word;
+        overflow-wrap: break-word;
+    }
+    
+    .cursor {
+        width: 2px;
+        margin-left: 2px;
+    }
+    
+    .countdown-container {
+        min-height: 50vh;
+    }
+    
+    .countdown-number {
+        font-size: clamp(5rem, 25vw, 10rem);
+    }
+    
+    .cake-container {
+        min-height: 55vh;
+        padding: var(--spacing-sm);
+    }
+    
+    .wish-instruction {
+        font-size: clamp(1.05rem, 4.5vw, 1.4rem);
+        margin-bottom: var(--spacing-sm);
+    }
+    
+    .birthday-cake {
+        width: clamp(160px, 45vw, 240px);
+        height: clamp(180px, 50vw, 260px);
+    }
+    
+    .candles {
+        gap: clamp(12px, 4vw, 25px);
+    }
+    
+    .candle {
+        width: clamp(7px, 2.5vw, 10px);
+        height: clamp(35px, 12vw, 50px);
+    }
+    
+    .flame {
+        width: clamp(10px, 4vw, 16px);
+        height: clamp(15px, 5vw, 22px);
+    }
+    
+    .letter-container {
+        min-height: 65vh;
+        padding: var(--spacing-sm);
+    }
+    
+    .letter-envelope {
+        width: clamp(260px, 90vw, 500px);
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .letter-paper {
+        padding: clamp(1.2rem, 5vw, 2rem);
+        max-height: 55vh;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    .letter-text {
+        font-size: clamp(0.95rem, 4vw, 1.15rem);
+        line-height: 1.7;
+        word-break: break-word;
+        overflow-wrap: break-word;
+    }
+    
+    .final-message-container {
+        padding: var(--spacing-sm);
+        max-width: 100%;
+    }
+    
+    .final-message-text {
+        font-size: clamp(1.05rem, 4.5vw, 1.3rem);
+        line-height: 1.8;
+        padding: 0 0.5rem;
+        word-break: break-word;
+        overflow-wrap: break-word;
+    }
+    
+    .final-message-text p {
+        margin-bottom: var(--spacing-sm);
+    }
+    
+    .final-title {
+        font-size: clamp(2.2rem, 10vw, 4rem);
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .thank-you-message {
+        padding: var(--spacing-sm);
+        max-width: 100%;
+    }
+    
+    .thank-you-text {
+        font-size: clamp(1.05rem, 4.5vw, 1.3rem);
+        line-height: 1.9;
+        padding: 0 0.5rem;
+        word-break: break-word;
+        overflow-wrap: break-word;
+    }
+    
+    .ambient-light {
+        width: 600px;
+        height: 600px;
+    }
+    
+    .particle {
+        width: 10px;
+        height: 10px;
+    }
+}
+
+/* === EXTRA SMALL MOBILE (320px - 374px) === */
+@media screen and (max-width: 374px) {
+    :root {
+        font-size: 13px;
+    }
+    
+    .title-line {
+        font-size: clamp(1.8rem, 11vw, 3rem);
+    }
+    
+    .hero-name {
+        font-size: clamp(1.4rem, 9vw, 2.4rem);
+    }
+    
+    .subtitle-line {
+        font-size: clamp(0.9rem, 4.5vw, 1.1rem);
+    }
+    
+    .message-heading {
+        font-size: clamp(1.4rem, 8vw, 2.4rem);
+    }
+    
+    .typing-text {
+        font-size: clamp(1rem, 5.5vw, 1.4rem);
+    }
+    
+    .cta-button {
+        padding: 0.75rem 1.5rem;
+        font-size: clamp(0.7rem, 3.5vw, 0.9rem);
+    }
+    
+    .birthday-cake {
+        width: clamp(140px, 48vw, 200px);
+        height: clamp(160px, 52vw, 220px);
+    }
+    
+    .letter-paper {
+        padding: 1rem;
+    }
+}
+
+/* === TALL MOBILE (height > 

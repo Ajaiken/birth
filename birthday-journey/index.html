@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="A Cinematic Birthday Journey">
+    <title>Happy Birthday — Kothai Nachiyar</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&family=Cinzel:wght@400;600&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    
+    <!-- Falling Leaves/Petals Container -->
+    <div id="particles-container" aria-hidden="true"></div>
+    
+    <!-- PAGE 1: THE BEGINNING -->
+    <section id="page1" class="page active" tabindex="-1">
+        <div class="page-content">
+            <div class="hero-title">
+                <h1 class="title-line title-line-1">Happy Birthday</h1>
+                <h1 class="title-line title-line-2">My Everything</h1>
+                <h2 class="hero-name" id="heroName">Kothai Nachiyar</h2>
+            </div>
+            
+            <div class="hero-subtitle">
+                <p class="subtitle-line subtitle-line-1" id="introLine1">Some people become memories.</p>
+                <p class="subtitle-line subtitle-line-2" id="introLine2">You became a part of my story.</p>
+            </div>
+            
+            <button class="cta-button" id="btn-page1" aria-label="Start the journey" tabindex="0">
+                <span class="button-text">Start The Next Journey</span>
+                <span class="button-glow"></span>
+            </button>
+        </div>
+        
+        <div class="ambient-light"></div>
+    </section>
+
+    <!-- PAGE 2: MY CUTE PRINCESS -->
+    <section id="page2" class="page" tabindex="-1">
+        <div class="page-content">
+            <h1 class="section-title" id="page2Title">My Cute Princess</h1>
+            
+            <div class="image-container" id="firstMeetContainer">
+                <div class="image-frame">
+                    <img id="first-meet.jpg" 
+                         src="C:\Users\ajail\Downloads\birth\birthday-journey\assets\images\first-meet.jpg"
+                         alt="My Cute Princess" 
+                         class="cinematic-image"
+                         onerror="this.style.display='block'">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+            
+            <button class="cta-button" id="btn-page2" aria-label="Continue the story" tabindex="0">
+                <span class="button-text">Continue Our Story</span>
+                <span class="button-glow"></span>
+            </button>
+        </div>
+        
+        <div class="ambient-light"></div>
+    </section>
+
+    <!-- PAGE 3: A MESSAGE (FIXED - Better visibility & button) -->
+    <section id="page3" class="page" tabindex="-1">
+        <div class="page-content page-content-scrollable">
+            <h1 class="message-heading" id="messageHeading">Hey My Darling</h1>
+            
+            <div class="message-container">
+                <div class="typing-wrapper">
+                    <p id="typingMessage" class="typing-text"></p>
+                    <span id="typingCursor" class="cursor">|</span>
+                </div>
+            </div>
+            
+            <div class="button-container">
+                <button class="cta-button hidden" id="btn-page3" aria-label="Keep reading" tabindex="0">
+                    <span class="button-text">Keep Reading</span>
+                    <span class="button-glow"></span>
+                </button>
+            </div>
+        </div>
+        
+        <div class="ambient-light"></div>
+    </section>
+
+    <!-- PAGE 4: TO CELEBRATE -->
+    <section id="page4" class="page" tabindex="-1">
+        <div class="page-content">
+            <h1 class="section-title celebration-title">To Celebrate</h1>
+            
+            <button class="cta-button celebrate-button" id="btn-celebrate" aria-label="Start celebration" tabindex="0">
+                <span class="button-text">To Celebrate</span>
+                <span class="button-glow"></span>
+            </button>
+        </div>
+        
+        <div class="ambient-light"></div>
+    </section>
+
+    <!-- PAGE 5: COUNTDOWN & CAKE -->
+    <section id="page5" class="page" tabindex="-1">
+        <div class="page-content">
+            <!-- Countdown -->
+            <div id="countdownContainer" class="countdown-container" style="display: none;">
+                <div id="countdownNumber" class="countdown-number">10</div>
+            </div>
+            
+            <!-- Cake Scene -->
+            <div id="cakeContainer" class="cake-container hidden">
+                <p class="wish-instruction">Make a wish...</p>
+                
+                <div id="birthdayCake" class="birthday-cake" role="button" tabindex="0" aria-label="Click to make a wish">
+                    <!-- Cake Layers -->
+                    <div class="cake-layer cake-layer-3"></div>
+                    <div class="cake-layer cake-layer-2"></div>
+                    <div class="cake-layer cake-layer-1"></div>
+                    
+                    <!-- Candles -->
+                    <div class="candles">
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                        </div>
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                        </div>
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Letter Scene -->
+            <div id="letterContainer" class="letter-container hidden">
+                <div class="letter-envelope">
+                    <div class="letter-paper">
+                        <div class="letter-content">
+                            <p id="letterMessage" class="letter-text"></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="cta-button hidden" id="btn-letter" aria-label="Continue to memory" tabindex="0">
+                    <span class="button-text">One More Memory</span>
+                    <span class="button-glow"></span>
+                </button>
+            </div>
+        </div>
+        
+        <div class="ambient-light"></div>
+    </section>
+
+    <!-- PAGE 6: PHOTO MEMORY -->
+    <section id="page6" class="page" tabindex="-1">
+        <div class="page-content">
+            <h1 class="section-title">A Memory Forever</h1>
+            
+            <div class="image-container memory-container">
+                <div class="image-frame memory-frame">
+                    <img id="final-memory" 
+                         src="C:\Users\ajail\Downloads\birth\birthday-journey\assets\images\final-memory.jpg"
+                         alt="Our Memory" 
+                         class="cinematic-image"
+                         onerror="this.style.display='block'">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+            
+            <button class="cta-button" id="btn-page6" aria-label="Continue" tabindex="0">
+                <span class="button-text">One More Thing...</span>
+                <span class="button-glow"></span>
+            </button>
+        </div>
+        
+        <div class="ambient-light"></div>
+    </section>
+
+    <!-- PAGE 7: FINAL MESSAGE -->
+    <section id="page7" class="page" tabindex="-1">
+        <div class="page-content">
+            <h1 class="section-title">One More Thing...</h1>
+            
+            <div class="final-message-container">
+                <div id="finalMessageContent" class="final-message-text"></div>
+            </div>
+            
+            <button class="cta-button" id="btn-page7" aria-label="Continue to final page" tabindex="0">
+                <span class="button-text">Continue</span>
+                <span class="button-glow"></span>
+            </button>
+        </div>
+        
+        <div class="ambient-light"></div>
+    </section>
+
+    <!-- PAGE 8: THANK YOU -->
+    <section id="page8" class="page" tabindex="-1">
+        <div class="page-content">
+            <h1 class="section-title final-title">Thank You</h1>
+            
+            <div class="thank-you-message">
+                <p id="thankYouMessage" class="thank-you-text"></p>
+            </div>
+        </div>
+        
+        <div class="ambient-light peaceful"></div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="js/config.js"></script>
+    <script src="js/effects.js"></script>
+    <script src="js/typing.js"></script>
+    <script src="js/countdown.js"></script>
+    <script src="js/cake.js"></script>
+    <script src="js/transitions.js"></script>
+    <script src="js/interactions.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
